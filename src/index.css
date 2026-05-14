@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-gold-50: #fffdf0;
+  --color-gold-100: #fff9c2;
+  --color-gold-200: #ffef8a;
+  --color-gold-300: #ffe045;
+  --color-gold-400: #ffd11a;
+  --color-gold-500: #e6b800;
+  --color-gold-600: #bf9500;
+  --color-gold-700: #997300;
+  --color-gold-800: #735400;
+  --color-gold-900: #4d3800;
+}
+
+@layer base {
+  body {
+    @apply bg-neutral-950 text-neutral-100 selection:bg-gold-500 selection:text-neutral-950;
+  }
+}
+
+.glass {
+  @apply bg-white/5 backdrop-blur-md border border-white/10;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, var(--color-gold-400), var(--color-gold-600));
+}
